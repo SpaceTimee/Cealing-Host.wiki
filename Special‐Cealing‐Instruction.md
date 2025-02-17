@@ -7,7 +7,7 @@
 5. 点击或长按 **启动伪造** 来启动浏览器
 6. 使用完别忘了点击 **停止全局伪造**，Enjoy!
 
-## 如何伪造 Twitch 资源文件 & Niconico (assets.twitch.tv & *nicovideo.com)
+## 如何伪造 Twitch, Niconico, Hugging Face, Docker Hub
 1. 进入 **里 Sheas Cealer**
 2. 点击 **更新上游规则** 来获取最新内置规则
 3. 长按 **启动全局伪造** 来启动全局伪造
