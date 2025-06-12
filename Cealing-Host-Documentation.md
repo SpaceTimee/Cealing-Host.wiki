@@ -12,10 +12,11 @@
   * 该值以比索符号开头 ($): 会在全局伪造时忽略该匹配 (即该匹配仅用于浏览器伪造)
 
 * 例如:
-  * "wikipedia.org": 仅匹配 wikipedia.org, 不匹配 www.wikipedia.org, zh.wikipedia.org 等
-  * "*wikipedia.org": 匹配 wikipedia.org, www.wikipedia.org, zh.wikipedia.org 等，不匹配 wikinews.org, www.wiktionary.org 等
-  * "$\*wik\*.org": 匹配 wikipedia.org, www.wikipedia.org, zh.wikipedia.org, wikinews.org, www.wiktionary.org 等，且仅用于全局伪造
-  * "#\*wik\*.org^\*wiki\*edia.org" 匹配 wikinews.org, www.wiktionary.org, wiki.archlinux.org 等，不匹配 wikipedia.org, www.wikimedia.org 等，且仅用于浏览器伪造
+  * ["wikipedia.org"]: 仅匹配 wikipedia.org, 不匹配 www.wikipedia.org, zh.wikipedia.org 等
+  * ["wikipedia.org","www.wikipedia.org"]: 仅匹配 wikipedia.org 和 www.wikipedia.org，不匹配 zh.wikipedia.org 等
+  * ["*wikipedia.org"]: 匹配 wikipedia.org, www.wikipedia.org, zh.wikipedia.org 等，不匹配 wikinews.org, www.wiktionary.org 等
+  * ["$\*wik\*.org"]: 匹配 wikipedia.org, www.wikipedia.org, zh.wikipedia.org, wikinews.org, www.wiktionary.org 等，且仅用于全局伪造
+  * ["#\*wik\*.org^\*wiki\*edia.org]" 匹配 wikinews.org, www.wiktionary.org, wiki.archlinux.org 等，不匹配 wikipedia.org, www.wikimedia.org 等，且仅用于浏览器伪造
 
 * 注意:
   * 该值不可为空数组
